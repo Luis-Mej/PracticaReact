@@ -1,0 +1,63 @@
+/* Estilos para el contenedor principal */
+    .main-app-container {
+      background-color: #f7f7f7;
+      min-height: 100vh;
+      padding: 30px;
+      font-family: 'Arial', sans-serif;
+    }
+
+    /* Estilos del Header */
+    .header-container {
+      text-align: center;
+      margin-bottom: 40px;
+      padding: 20px;
+      background-color: #3f51b5;
+      color: white;
+      border-radius: 8px;
+    }
+
+    .header-container h1 {
+      font-size: 2.5em;
+    }
+
+    /* Estilos para la lista de tarjetas (responsividad) */
+    .profile-list-container {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Estilos para las tarjetas (bordes, padding, margin, etc.) */
+    .profile-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 0;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .card-title {
+      font-size: 1.5em;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .card-subtitle {
+      font-size: 1em;
+      color: #3f51b5;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .card-description {
+      color: #666;
+    }
